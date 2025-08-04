@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="
+    style.css" />
+    <title>The Little Market</title>
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">the little market</a>
+        <nav class="main-nav">
+            <ul>
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="products.html">Products</a></li>
+                <li><a class="nav-link" href="form.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-main">
+        <h2 class="page-title">Place Your Order</h2>
+        <form action="thank-you.html" method="get" class="order-form">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Shipping Address:</label>
+                <textarea id="address" name="address" rows="4" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="product">Product Name:</label>
+                <input type="text" id="product" name="product" required>
+            </div>
+            <div class="form-group">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" required>
+            </div>
+            <button type="submit" class="btn">Send Order</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+        </div>
+    </footer>
+</body>
+
+</html>
